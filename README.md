@@ -2,6 +2,8 @@
 This is currently a Pet project.
 Inspired in [AI By Hand](https://www.youtube.com/watch?v=1oqYLaLRsB4&list=PL0cq-CiC5QhuyQQ-Qi5Qr5e5Rbzrn7beY)
 Interactive desktop workbook for math and computer science exercises built with Go and [Fyne](https://fyne.io/).
+![ai_by_hand_app.png](./docs/ai_by_hand_app.png)
+
 
 ## Running
 
